@@ -1,4 +1,4 @@
 from django.contrib import admin
-from .models import Tasca
+from .models import Recurs
 
-admin.site.register(Tasca)
+admin.site.register(Recurs)
